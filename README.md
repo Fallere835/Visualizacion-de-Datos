@@ -2,6 +2,7 @@
 
 **OBJETIVO DEL PROYECTO**
 Este repositorio contiene el desarrollo de un Dashboard interactivo construido con la libreria Dash de Python. El objetivo principal es explorar y comunicar la relacion existente entre los niveles de contaminacion atmosferica por material particulado (PM 2.5), el aumento de las atenciones de urgencia por causas respiratorias y la ocupacion de camas criticas en la zona sur de Chile (Osorno, Chiguayante, Concepcion, Temuco y Valdivia).
+<img width="1035" height="724" alt="image" src="https://github.com/user-attachments/assets/96758dd7-1e54-4066-8832-d17bec5a20a0" />
 
 **DESCRIPCION DE DIRECTORIOS**
 
